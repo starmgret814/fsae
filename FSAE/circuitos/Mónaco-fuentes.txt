@@ -1,0 +1,11 @@
+Mónaco, trazado de simulación de APEX
+
+Geometría base de Tomislav Bacinger, f1-circuits (MIT). Ver LICENCIA-f1-circuits.txt.
+https://github.com/bacinger/f1-circuits/blob/b8c7e17c528d54b65b3aa3b0e14a3278bf96b5ac/circuits/mc-1929.geojson
+
+Referencia de longitud y ubicación de los cortes de sector, mapa FIA de Mónaco 2025.
+https://www.fia.com/system/files/decision-document/2025_monaco_event_-_circuit_map_-_monaco_2025_revised.pdf#page=2
+
+Proyección local a metros, rotación para el mapa, suavizado periódico y escala a 3337 m.
+Meta y cortes aproximados sobre la geometría pública. Cortes a 1139,81 y 2548,12 m.
+El modelo usa elevación constante y factor de adherencia 1. El CSV no define zonas DRS.

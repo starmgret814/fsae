@@ -1,0 +1,43 @@
+# Visual Studio
+**/.vs/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.recipe
+ipch/
+
+# Compilaciones
+**/[Dd]ebug/
+**/[Rr]elease/
+**/x64/
+**/x86/
+**/bin/
+**/obj/
+TestResults/
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.tlog
+*.pch
+*.ipch
+*.log
+
+# Credenciales
+.env
+.env.*
+secrets.json
+credentials.json
+
+# Material académico local, no requerido para compilar ni ejecutar
+/docs/
+/FSAE/*.pdf
+
+# Archivos temporales
+*.tmp
+*.bak
+Thumbs.db
+Desktop.ini
+__pycache__/
+*.py[cod]

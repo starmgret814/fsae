@@ -1,0 +1,11 @@
+Interlagos, Autódromo José Carlos Pace. Trazado de simulación de APEX.
+
+Geometría base de Tomislav Bacinger, f1-circuits (MIT). Ver LICENCIA-f1-circuits.txt.
+https://github.com/bacinger/f1-circuits/blob/fda4a2f74728fa033c81ba8d3b628966a4a095d2/circuits/br-1940.geojson
+
+Referencia de longitud y ubicación de los cortes de sector: mapa FIA de São Paulo 2025.
+https://www.fia.com/system/files/decision-document/2025_sao_paulo_grand_prix_-_event_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_quarantine_zone_and_red_zones_map.pdf#page=2
+
+Proyección local a metros, rotación para el mapa, suavizado periódico y escala a 4309 m.
+Meta y cortes aproximados sobre la geometría pública. Cortes a 1227,59 y 3145,93 m.
+El modelo usa elevación constante y factor de adherencia 1. El CSV no define zonas DRS.
